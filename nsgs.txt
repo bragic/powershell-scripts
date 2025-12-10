@@ -1,2 +1,0 @@
-nsg-1,nsg-test
-nsg-2,nsg-test
