@@ -1,0 +1,199 @@
+{
+  "FlushConnection": null,
+  "SecurityRules": [
+    {
+      "Description": null,
+      "Protocol": "*",
+      "SourcePortRange": [
+        "*"
+      ],
+      "DestinationPortRange": [
+        "*"
+      ],
+      "SourceAddressPrefix": [
+        "*"
+      ],
+      "DestinationAddressPrefix": [
+        "*"
+      ],
+      "Access": "Allow",
+      "Priority": 4000,
+      "Direction": "Outbound",
+      "ProvisioningState": "Succeeded",
+      "SourceApplicationSecurityGroups": [],
+      "DestinationApplicationSecurityGroups": [],
+      "Name": "OUTBOUND",
+      "Etag": "W/\"cc362819-4729-4005-91f7-3712b3183a88\"",
+      "Id": "/subscriptions/a782a225-4a51-4455-a573-b30d9110348e/resourceGroups/NSG-Test/providers/Microsoft.Network/networkSecurityGroups/NSG-1/securityRules/OUTBOUND"
+    }
+  ],
+  "DefaultSecurityRules": [
+    {
+      "Description": "Allow inbound traffic from all VMs in VNET",
+      "Protocol": "*",
+      "SourcePortRange": [
+        "*"
+      ],
+      "DestinationPortRange": [
+        "*"
+      ],
+      "SourceAddressPrefix": [
+        "VirtualNetwork"
+      ],
+      "DestinationAddressPrefix": [
+        "VirtualNetwork"
+      ],
+      "Access": "Allow",
+      "Priority": 65000,
+      "Direction": "Inbound",
+      "ProvisioningState": "Succeeded",
+      "SourceApplicationSecurityGroups": [],
+      "DestinationApplicationSecurityGroups": [],
+      "Name": "AllowVnetInBound",
+      "Etag": "W/\"cc362819-4729-4005-91f7-3712b3183a88\"",
+      "Id": "/subscriptions/a782a225-4a51-4455-a573-b30d9110348e/resourceGroups/NSG-Test/providers/Microsoft.Network/networkSecurityGroups/NSG-1/defaultSecurityRules/AllowVnetInBound"
+    },
+    {
+      "Description": "Allow inbound traffic from azure load balancer",
+      "Protocol": "*",
+      "SourcePortRange": [
+        "*"
+      ],
+      "DestinationPortRange": [
+        "*"
+      ],
+      "SourceAddressPrefix": [
+        "AzureLoadBalancer"
+      ],
+      "DestinationAddressPrefix": [
+        "*"
+      ],
+      "Access": "Allow",
+      "Priority": 65001,
+      "Direction": "Inbound",
+      "ProvisioningState": "Succeeded",
+      "SourceApplicationSecurityGroups": [],
+      "DestinationApplicationSecurityGroups": [],
+      "Name": "AllowAzureLoadBalancerInBound",
+      "Etag": "W/\"cc362819-4729-4005-91f7-3712b3183a88\"",
+      "Id": "/subscriptions/a782a225-4a51-4455-a573-b30d9110348e/resourceGroups/NSG-Test/providers/Microsoft.Network/networkSecurityGroups/NSG-1/defaultSecurityRules/AllowAzureLoadBalancerInBound"
+    },
+    {
+      "Description": "Deny all inbound traffic",
+      "Protocol": "*",
+      "SourcePortRange": [
+        "*"
+      ],
+      "DestinationPortRange": [
+        "*"
+      ],
+      "SourceAddressPrefix": [
+        "*"
+      ],
+      "DestinationAddressPrefix": [
+        "*"
+      ],
+      "Access": "Deny",
+      "Priority": 65500,
+      "Direction": "Inbound",
+      "ProvisioningState": "Succeeded",
+      "SourceApplicationSecurityGroups": [],
+      "DestinationApplicationSecurityGroups": [],
+      "Name": "DenyAllInBound",
+      "Etag": "W/\"cc362819-4729-4005-91f7-3712b3183a88\"",
+      "Id": "/subscriptions/a782a225-4a51-4455-a573-b30d9110348e/resourceGroups/NSG-Test/providers/Microsoft.Network/networkSecurityGroups/NSG-1/defaultSecurityRules/DenyAllInBound"
+    },
+    {
+      "Description": "Allow outbound traffic from all VMs to all VMs in VNET",
+      "Protocol": "*",
+      "SourcePortRange": [
+        "*"
+      ],
+      "DestinationPortRange": [
+        "*"
+      ],
+      "SourceAddressPrefix": [
+        "VirtualNetwork"
+      ],
+      "DestinationAddressPrefix": [
+        "VirtualNetwork"
+      ],
+      "Access": "Allow",
+      "Priority": 65000,
+      "Direction": "Outbound",
+      "ProvisioningState": "Succeeded",
+      "SourceApplicationSecurityGroups": [],
+      "DestinationApplicationSecurityGroups": [],
+      "Name": "AllowVnetOutBound",
+      "Etag": "W/\"cc362819-4729-4005-91f7-3712b3183a88\"",
+      "Id": "/subscriptions/a782a225-4a51-4455-a573-b30d9110348e/resourceGroups/NSG-Test/providers/Microsoft.Network/networkSecurityGroups/NSG-1/defaultSecurityRules/AllowVnetOutBound"
+    },
+    {
+      "Description": "Allow outbound traffic from all VMs to Internet",
+      "Protocol": "*",
+      "SourcePortRange": [
+        "*"
+      ],
+      "DestinationPortRange": [
+        "*"
+      ],
+      "SourceAddressPrefix": [
+        "*"
+      ],
+      "DestinationAddressPrefix": [
+        "Internet"
+      ],
+      "Access": "Allow",
+      "Priority": 65001,
+      "Direction": "Outbound",
+      "ProvisioningState": "Succeeded",
+      "SourceApplicationSecurityGroups": [],
+      "DestinationApplicationSecurityGroups": [],
+      "Name": "AllowInternetOutBound",
+      "Etag": "W/\"cc362819-4729-4005-91f7-3712b3183a88\"",
+      "Id": "/subscriptions/a782a225-4a51-4455-a573-b30d9110348e/resourceGroups/NSG-Test/providers/Microsoft.Network/networkSecurityGroups/NSG-1/defaultSecurityRules/AllowInternetOutBound"
+    },
+    {
+      "Description": "Deny all outbound traffic",
+      "Protocol": "*",
+      "SourcePortRange": [
+        "*"
+      ],
+      "DestinationPortRange": [
+        "*"
+      ],
+      "SourceAddressPrefix": [
+        "*"
+      ],
+      "DestinationAddressPrefix": [
+        "*"
+      ],
+      "Access": "Deny",
+      "Priority": 65500,
+      "Direction": "Outbound",
+      "ProvisioningState": "Succeeded",
+      "SourceApplicationSecurityGroups": [],
+      "DestinationApplicationSecurityGroups": [],
+      "Name": "DenyAllOutBound",
+      "Etag": "W/\"cc362819-4729-4005-91f7-3712b3183a88\"",
+      "Id": "/subscriptions/a782a225-4a51-4455-a573-b30d9110348e/resourceGroups/NSG-Test/providers/Microsoft.Network/networkSecurityGroups/NSG-1/defaultSecurityRules/DenyAllOutBound"
+    }
+  ],
+  "NetworkInterfaces": [],
+  "Subnets": [],
+  "ProvisioningState": "Succeeded",
+  "ResourceGroupName": "NSG-Test",
+  "Location": "eastus",
+  "ResourceGuid": "12d16ee2-838c-468b-80ae-eb28225c15cd",
+  "Type": "Microsoft.Network/networkSecurityGroups",
+  "Tag": {},
+  "TagsTable": null,
+  "Name": "NSG-1",
+  "Etag": "W/\"cc362819-4729-4005-91f7-3712b3183a88\"",
+  "Id": "/subscriptions/a782a225-4a51-4455-a573-b30d9110348e/resourceGroups/NSG-Test/providers/Microsoft.Network/networkSecurityGroups/NSG-1",
+  "FlushConnectionText": "null",
+  "SecurityRulesText": "[\r\n  {\r\n    \"Name\": \"OUTBOUND\",\r\n    \"Etag\": \"W/\\\"cc362819-4729-4005-91f7-3712b3183a88\\\"\",\r\n    \"Id\": \"/subscriptions/a782a225-4a51-4455-a573-b30d9110348e/resourceGroups/NSG-Test/providers/Microsoft.Network/networkSecurityGroups/NSG-1/securityRules/OUTBOUND\",\r\n    \"Protocol\": \"*\",\r\n    \"SourcePortRange\": [\r\n      \"*\"\r\n    ],\r\n    \"DestinationPortRange\": [\r\n      \"*\"\r\n    ],\r\n    \"SourceAddressPrefix\": [\r\n      \"*\"\r\n    ],\r\n    \"DestinationAddressPrefix\": [\r\n      \"*\"\r\n    ],\r\n    \"Access\": \"Allow\",\r\n    \"Priority\": 4000,\r\n    \"Direction\": \"Outbound\",\r\n    \"ProvisioningState\": \"Succeeded\",\r\n    \"SourceApplicationSecurityGroups\": [],\r\n    \"DestinationApplicationSecurityGroups\": []\r\n  }\r\n]",
+  "DefaultSecurityRulesText": "[\r\n  {\r\n    \"Name\": \"AllowVnetInBound\",\r\n    \"Etag\": \"W/\\\"cc362819-4729-4005-91f7-3712b3183a88\\\"\",\r\n    \"Id\": \"/subscriptions/a782a225-4a51-4455-a573-b30d9110348e/resourceGroups/NSG-Test/providers/Microsoft.Network/networkSecurityGroups/NSG-1/defaultSecurityRules/AllowVnetInBound\",\r\n    \"Description\": \"Allow inbound traffic from all VMs in VNET\",\r\n    \"Protocol\": \"*\",\r\n    \"SourcePortRange\": [\r\n      \"*\"\r\n    ],\r\n    \"DestinationPortRange\": [\r\n      \"*\"\r\n    ],\r\n    \"SourceAddressPrefix\": [\r\n      \"VirtualNetwork\"\r\n    ],\r\n    \"DestinationAddressPrefix\": [\r\n      \"VirtualNetwork\"\r\n    ],\r\n    \"Access\": \"Allow\",\r\n    \"Priority\": 65000,\r\n    \"Direction\": \"Inbound\",\r\n    \"ProvisioningState\": \"Succeeded\",\r\n    \"SourceApplicationSecurityGroups\": [],\r\n    \"DestinationApplicationSecurityGroups\": []\r\n  },\r\n  {\r\n    \"Name\": \"AllowAzureLoadBalancerInBound\",\r\n    \"Etag\": \"W/\\\"cc362819-4729-4005-91f7-3712b3183a88\\\"\",\r\n    \"Id\": \"/subscriptions/a782a225-4a51-4455-a573-b30d9110348e/resourceGroups/NSG-Test/providers/Microsoft.Network/networkSecurityGroups/NSG-1/defaultSecurityRules/AllowAzureLoadBalancerInBound\",\r\n    \"Description\": \"Allow inbound traffic from azure load balancer\",\r\n    \"Protocol\": \"*\",\r\n    \"SourcePortRange\": [\r\n      \"*\"\r\n    ],\r\n    \"DestinationPortRange\": [\r\n      \"*\"\r\n    ],\r\n    \"SourceAddressPrefix\": [\r\n      \"AzureLoadBalancer\"\r\n    ],\r\n    \"DestinationAddressPrefix\": [\r\n      \"*\"\r\n    ],\r\n    \"Access\": \"Allow\",\r\n    \"Priority\": 65001,\r\n    \"Direction\": \"Inbound\",\r\n    \"ProvisioningState\": \"Succeeded\",\r\n    \"SourceApplicationSecurityGroups\": [],\r\n    \"DestinationApplicationSecurityGroups\": []\r\n  },\r\n  {\r\n    \"Name\": \"DenyAllInBound\",\r\n    \"Etag\": \"W/\\\"cc362819-4729-4005-91f7-3712b3183a88\\\"\",\r\n    \"Id\": \"/subscriptions/a782a225-4a51-4455-a573-b30d9110348e/resourceGroups/NSG-Test/providers/Microsoft.Network/networkSecurityGroups/NSG-1/defaultSecurityRules/DenyAllInBound\",\r\n    \"Description\": \"Deny all inbound traffic\",\r\n    \"Protocol\": \"*\",\r\n    \"SourcePortRange\": [\r\n      \"*\"\r\n    ],\r\n    \"DestinationPortRange\": [\r\n      \"*\"\r\n    ],\r\n    \"SourceAddressPrefix\": [\r\n      \"*\"\r\n    ],\r\n    \"DestinationAddressPrefix\": [\r\n      \"*\"\r\n    ],\r\n    \"Access\": \"Deny\",\r\n    \"Priority\": 65500,\r\n    \"Direction\": \"Inbound\",\r\n    \"ProvisioningState\": \"Succeeded\",\r\n    \"SourceApplicationSecurityGroups\": [],\r\n    \"DestinationApplicationSecurityGroups\": []\r\n  },\r\n  {\r\n    \"Name\": \"AllowVnetOutBound\",\r\n    \"Etag\": \"W/\\\"cc362819-4729-4005-91f7-3712b3183a88\\\"\",\r\n    \"Id\": \"/subscriptions/a782a225-4a51-4455-a573-b30d9110348e/resourceGroups/NSG-Test/providers/Microsoft.Network/networkSecurityGroups/NSG-1/defaultSecurityRules/AllowVnetOutBound\",\r\n    \"Description\": \"Allow outbound traffic from all VMs to all VMs in VNET\",\r\n    \"Protocol\": \"*\",\r\n    \"SourcePortRange\": [\r\n      \"*\"\r\n    ],\r\n    \"DestinationPortRange\": [\r\n      \"*\"\r\n    ],\r\n    \"SourceAddressPrefix\": [\r\n      \"VirtualNetwork\"\r\n    ],\r\n    \"DestinationAddressPrefix\": [\r\n      \"VirtualNetwork\"\r\n    ],\r\n    \"Access\": \"Allow\",\r\n    \"Priority\": 65000,\r\n    \"Direction\": \"Outbound\",\r\n    \"ProvisioningState\": \"Succeeded\",\r\n    \"SourceApplicationSecurityGroups\": [],\r\n    \"DestinationApplicationSecurityGroups\": []\r\n  },\r\n  {\r\n    \"Name\": \"AllowInternetOutBound\",\r\n    \"Etag\": \"W/\\\"cc362819-4729-4005-91f7-3712b3183a88\\\"\",\r\n    \"Id\": \"/subscriptions/a782a225-4a51-4455-a573-b30d9110348e/resourceGroups/NSG-Test/providers/Microsoft.Network/networkSecurityGroups/NSG-1/defaultSecurityRules/AllowInternetOutBound\",\r\n    \"Description\": \"Allow outbound traffic from all VMs to Internet\",\r\n    \"Protocol\": \"*\",\r\n    \"SourcePortRange\": [\r\n      \"*\"\r\n    ],\r\n    \"DestinationPortRange\": [\r\n      \"*\"\r\n    ],\r\n    \"SourceAddressPrefix\": [\r\n      \"*\"\r\n    ],\r\n    \"DestinationAddressPrefix\": [\r\n      \"Internet\"\r\n    ],\r\n    \"Access\": \"Allow\",\r\n    \"Priority\": 65001,\r\n    \"Direction\": \"Outbound\",\r\n    \"ProvisioningState\": \"Succeeded\",\r\n    \"SourceApplicationSecurityGroups\": [],\r\n    \"DestinationApplicationSecurityGroups\": []\r\n  },\r\n  {\r\n    \"Name\": \"DenyAllOutBound\",\r\n    \"Etag\": \"W/\\\"cc362819-4729-4005-91f7-3712b3183a88\\\"\",\r\n    \"Id\": \"/subscriptions/a782a225-4a51-4455-a573-b30d9110348e/resourceGroups/NSG-Test/providers/Microsoft.Network/networkSecurityGroups/NSG-1/defaultSecurityRules/DenyAllOutBound\",\r\n    \"Description\": \"Deny all outbound traffic\",\r\n    \"Protocol\": \"*\",\r\n    \"SourcePortRange\": [\r\n      \"*\"\r\n    ],\r\n    \"DestinationPortRange\": [\r\n      \"*\"\r\n    ],\r\n    \"SourceAddressPrefix\": [\r\n      \"*\"\r\n    ],\r\n    \"DestinationAddressPrefix\": [\r\n      \"*\"\r\n    ],\r\n    \"Access\": \"Deny\",\r\n    \"Priority\": 65500,\r\n    \"Direction\": \"Outbound\",\r\n    \"ProvisioningState\": \"Succeeded\",\r\n    \"SourceApplicationSecurityGroups\": [],\r\n    \"DestinationApplicationSecurityGroups\": []\r\n  }\r\n]",
+  "NetworkInterfacesText": "[]",
+  "SubnetsText": "[]"
+}
